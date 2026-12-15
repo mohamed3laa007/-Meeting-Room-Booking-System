@@ -1,0 +1,87 @@
+Booking System — Task 1: System Request & Feasibility Study
+
+1. System Request
+
+Project Title
+Centralized Booking System
+
+Sponsor & Stakeholders
+• Project Sponsor: Operations & Booking Management
+• Primary Users: Customers / End Users, Booking Administrators / Coordinators, Facility & Resource Managers
+• Technical Team: Systems Analysts, Software Developers, Database & QA Engineers
+
+Business Need & Problem Statement
+Manual or fragmented booking workflows—such as spreadsheets, phone calls, messages, or disconnected forms—often cause double bookings, delayed confirmations, unclear availability, and heavy administrative follow-up. A centralized Booking System provides a single source of truth for real-time availability, instant or rule-based reservations, automated notifications, and accurate usage reporting.
+
+Project Scope
+• In Scope:
+◦ User account registration, login, and role-based access control (User, Staff/Admin).
+◦ Real-time availability search, slot/resource selection, booking creation, modification, and cancellation.
+◦ Booking rules enforcement (operating hours, capacity/quantity limits, lead times, conflict prevention).
+◦ Automated confirmation and reminder notifications, plus an admin dashboard for schedules and basic reports.
+• Out of Scope (Phase 1):
+◦ Complex third-party ERP integrations or multi-currency enterprise accounting modules.
+◦ Advanced AI demand forecasting or native mobile apps (covered in future phases if needed).
+
+Expected Business Value & System Capabilities
+• Eliminate Scheduling Conflicts: Atomic slot/resource locking prevents overlapping reservations.
+• Faster Self-Service Bookings: Users check availability and book anytime without waiting on manual approval for standard slots.
+• Operational Visibility: Administrators gain clear views of utilization rates, cancellations, and peak demand.
+• Auditability & Control: Every booking state change (pending, confirmed, cancelled, completed) is logged with timestamps and actor details.
+
+───
+
+2. Feasibility Study
+
+2.1 Technical Feasibility
+• Architecture & Stack: A standard web application (responsive frontend, backend API, and relational database) fits the requirements well and is straightforward to build and maintain.
+• Key Technical Controls: Database transactions/row-level locking or unique booking constraints to prevent double bookings, timezone-aware date/time storage (UTC in storage, local display), and automated email/notification hooks.
+• Team & Tooling: Achievable with mainstream web and database technologies familiar to standard development teams, with low integration complexity in Phase 1.
+• Verdict:Technically Feasible (low-to-moderate technical risk).
+
+2.2 Operational Feasibility
+• User Adoption: Self-service booking reduces friction for end users while freeing staff from repetitive manual entry and status checks.
+• Workflow Alignment: Supports clear cancellation/rescheduling rules and admin overrides so real-world exceptions can be handled cleanly.
+• Training & Change Management: Minimal training is needed for end users; staff require a short walkthrough on managing schedules, approvals, and reports.
+• Verdict:Operationally Feasible with clear booking policies and brief staff onboarding.
+
+2.3 Economic Feasibility
+• Typical Cost Categories:
+◦ Development & Setup: Initial design, coding, testing, and deployment effort.
+◦ Ongoing / Operational: Cloud hosting or server maintenance, database backups, domain/SSL, and notification service usage.
+• Expected Benefits: Reduced administrative hours spent coordinating bookings, fewer no-shows/errors from reminders and clear policies, and higher resource utilization.
+• Verdict:Economically Feasible—low ongoing operating overhead relative to time saved and booking accuracy gained.
+
+2.4 Schedule Feasibility
+• Target Delivery Approach: Iterative milestones (Requirements & Design -> Core Booking & Database -> Notifications, Admin Controls & Testing -> Deployment).
+• Key Schedule Risks: Scope creep (adding extra features mid-build) or unclear business rules (such as cancellation cutoff windows).
+• Verdict:Schedule Feasible provided Phase 1 scope stays focused and booking rules are finalized early.
+
+───
+
+3. Feasibility Summary & Recommendation
+
+
+Dimension
+Rating
+Key Takeaway
+
+Technical
+High
+Proven web + relational DB stack; conflict prevention is straightforward.
+
+Operational
+High
+Streamlines booking for users and cuts manual coordination for staff.
+
+Economic
+High
+Modest setup and hosting costs offset by efficiency and accuracy gains.
+
+Schedule
+High
+Achievable on a standard phased timeline with disciplined scope control.
+
+
+
+Recommendation:Approve and Proceed with the Booking System project under a controlled Phase 1 scope.
